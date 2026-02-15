@@ -1,0 +1,7 @@
+{
+  "name": "Copy of AccounTech Pro",
+  "description": "A high-end mobile-first workspace for modern accountants featuring AI-powered document scanning, financial dashboards, and a specialized tax advisory assistant.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
